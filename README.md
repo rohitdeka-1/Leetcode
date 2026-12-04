@@ -10,6 +10,7 @@ Feel free to browse, learn, and contribute!
 | ------- |
 | [0001-two-sum](https://github.com/rohitdeka-1/Leetcode/tree/master/0001-two-sum) |
 | [0053-maximum-subarray](https://github.com/rohitdeka-1/Leetcode/tree/master/0053-maximum-subarray) |
+| [0079-word-search](https://github.com/rohitdeka-1/Leetcode/tree/master/0079-word-search) |
 | [0219-contains-duplicate-ii](https://github.com/rohitdeka-1/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/rohitdeka-1/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0454-4sum-ii](https://github.com/rohitdeka-1/Leetcode/tree/master/0454-4sum-ii) |
@@ -49,6 +50,7 @@ Feel free to browse, learn, and contribute!
 | [0003-longest-substring-without-repeating-characters](https://github.com/rohitdeka-1/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/rohitdeka-1/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0076-minimum-window-substring](https://github.com/rohitdeka-1/Leetcode/tree/master/0076-minimum-window-substring) |
+| [0079-word-search](https://github.com/rohitdeka-1/Leetcode/tree/master/0079-word-search) |
 | [0242-valid-anagram](https://github.com/rohitdeka-1/Leetcode/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/rohitdeka-1/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/rohitdeka-1/Leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -184,6 +186,7 @@ Feel free to browse, learn, and contribute!
 ## Matrix
 |  |
 | ------- |
+| [0079-word-search](https://github.com/rohitdeka-1/Leetcode/tree/master/0079-word-search) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/rohitdeka-1/Leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 ## Dynamic Programming
 |  |
@@ -193,4 +196,9 @@ Feel free to browse, learn, and contribute!
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/rohitdeka-1/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0079-word-search](https://github.com/rohitdeka-1/Leetcode/tree/master/0079-word-search) |
+## Depth-First Search
+|  |
+| ------- |
+| [0079-word-search](https://github.com/rohitdeka-1/Leetcode/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
