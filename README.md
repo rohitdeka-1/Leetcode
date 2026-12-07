@@ -11,6 +11,7 @@ Feel free to browse, learn, and contribute!
 | [0001-two-sum](https://github.com/rohitdeka-1/Leetcode/tree/master/0001-two-sum) |
 | [0053-maximum-subarray](https://github.com/rohitdeka-1/Leetcode/tree/master/0053-maximum-subarray) |
 | [0079-word-search](https://github.com/rohitdeka-1/Leetcode/tree/master/0079-word-search) |
+| [0200-number-of-islands](https://github.com/rohitdeka-1/Leetcode/tree/master/0200-number-of-islands) |
 | [0219-contains-duplicate-ii](https://github.com/rohitdeka-1/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/rohitdeka-1/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0454-4sum-ii](https://github.com/rohitdeka-1/Leetcode/tree/master/0454-4sum-ii) |
@@ -187,6 +188,7 @@ Feel free to browse, learn, and contribute!
 |  |
 | ------- |
 | [0079-word-search](https://github.com/rohitdeka-1/Leetcode/tree/master/0079-word-search) |
+| [0200-number-of-islands](https://github.com/rohitdeka-1/Leetcode/tree/master/0200-number-of-islands) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/rohitdeka-1/Leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 ## Dynamic Programming
 |  |
@@ -201,16 +203,19 @@ Feel free to browse, learn, and contribute!
 |  |
 | ------- |
 | [0079-word-search](https://github.com/rohitdeka-1/Leetcode/tree/master/0079-word-search) |
+| [0200-number-of-islands](https://github.com/rohitdeka-1/Leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/rohitdeka-1/Leetcode/tree/master/0547-number-of-provinces) |
 | [1971-find-if-path-exists-in-graph](https://github.com/rohitdeka-1/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/rohitdeka-1/Leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/rohitdeka-1/Leetcode/tree/master/0547-number-of-provinces) |
 | [1971-find-if-path-exists-in-graph](https://github.com/rohitdeka-1/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/rohitdeka-1/Leetcode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/rohitdeka-1/Leetcode/tree/master/0547-number-of-provinces) |
 | [1971-find-if-path-exists-in-graph](https://github.com/rohitdeka-1/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
