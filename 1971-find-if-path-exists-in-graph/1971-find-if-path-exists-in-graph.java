@@ -7,7 +7,9 @@ class Solution {
         }
 
         Queue<Integer> queue = new LinkedList<>();
+
         int ver = adj.size();
+        
         boolean[] vis = new boolean[ver];
         for(int[] edge: edges){
             int u = edge[0];
