@@ -1,31 +1,23 @@
 class Solution {
     public int findCircleNum(int[][] isConnected) {
-        int count = 0;
         boolean[] vis = new boolean[isConnected.length];
-        
+        int count = 0;
         for(int i=0;i<isConnected.length;i++){
             if(!vis[i]){
                 count++;
-                bfs(i,vis,isConnected);
+                bfs(isConnected, vis, i);
             }
         }
         return count;
     }
-    
-    public void bfs(int i, boolean[] vis,int[][] isConnected){
-        Queue<Integer> q = new LinkedList<>();
-        vis[i] = true;
-        q.add(i);
-        while(!q.isEmpty()){
-            int front = q.poll();
-            for(int j=0;j<isConnected[front].length;j++){
-                if(isConnected[front][j]==1 && !vis[j]){
-                    vis[j] = true;
-                    q.add(j);
-                }
+
+    public void bfs(int[][] isConnected, boolean[] vis, int source){
+        vis[source] = true;
+        for(int neighbour=0;neighbour<isConnected.length;neighbour++){
+            if(isConnected[source][neighbour] == 1 && !vis[neighbour]){
+                bfs(isConnected, vis, neighbour);
             }
-        }
+        };
         return;
     }
-
 }
