@@ -1,1 +1,2 @@
 0103-binary-tree-zigzag-level-order-traversal
+0104-maximum-depth-of-binary-tree
