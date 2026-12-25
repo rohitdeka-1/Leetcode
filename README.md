@@ -208,6 +208,7 @@ Feel free to browse, learn, and contribute!
 | ------- |
 | [0079-word-search](https://github.com/rohitdeka-1/Leetcode/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/rohitdeka-1/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0100-same-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0133-clone-graph](https://github.com/rohitdeka-1/Leetcode/tree/master/0133-clone-graph) |
@@ -222,6 +223,7 @@ Feel free to browse, learn, and contribute!
 ## Breadth-First Search
 |  |
 | ------- |
+| [0100-same-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/0100-same-tree) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/rohitdeka-1/Leetcode/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/rohitdeka-1/Leetcode/tree/master/0107-binary-tree-level-order-traversal-ii) |
@@ -261,6 +263,7 @@ Feel free to browse, learn, and contribute!
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/rohitdeka-1/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0100-same-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/0100-same-tree) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/rohitdeka-1/Leetcode/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/rohitdeka-1/Leetcode/tree/master/0107-binary-tree-level-order-traversal-ii) |
@@ -271,6 +274,7 @@ Feel free to browse, learn, and contribute!
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/rohitdeka-1/Leetcode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0100-same-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/0100-same-tree) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/rohitdeka-1/Leetcode/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/rohitdeka-1/Leetcode/tree/master/0107-binary-tree-level-order-traversal-ii) |
