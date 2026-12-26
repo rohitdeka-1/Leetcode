@@ -1,1 +1,2 @@
 0100-same-tree
+0110-balanced-binary-tree
