@@ -218,6 +218,7 @@ Feel free to browse, learn, and contribute!
 | [0200-number-of-islands](https://github.com/rohitdeka-1/Leetcode/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/rohitdeka-1/Leetcode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/rohitdeka-1/Leetcode/tree/master/0210-course-schedule-ii) |
+| [0226-invert-binary-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/rohitdeka-1/Leetcode/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/rohitdeka-1/Leetcode/tree/master/0841-keys-and-rooms) |
@@ -234,6 +235,7 @@ Feel free to browse, learn, and contribute!
 | [0200-number-of-islands](https://github.com/rohitdeka-1/Leetcode/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/rohitdeka-1/Leetcode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/rohitdeka-1/Leetcode/tree/master/0210-course-schedule-ii) |
+| [0226-invert-binary-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/0226-invert-binary-tree) |
 | [0547-number-of-provinces](https://github.com/rohitdeka-1/Leetcode/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/rohitdeka-1/Leetcode/tree/master/0841-keys-and-rooms) |
 | [1971-find-if-path-exists-in-graph](https://github.com/rohitdeka-1/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
@@ -273,6 +275,7 @@ Feel free to browse, learn, and contribute!
 | [0111-minimum-depth-of-binary-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/rohitdeka-1/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/rohitdeka-1/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Tree
 |  |
@@ -286,6 +289,7 @@ Feel free to browse, learn, and contribute!
 | [0111-minimum-depth-of-binary-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/rohitdeka-1/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/rohitdeka-1/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
+| [0226-invert-binary-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/0543-diameter-of-binary-tree) |
 ## DP on Trees
 |  |
