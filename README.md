@@ -54,6 +54,7 @@ Feel free to browse, learn, and contribute!
 | [0076-minimum-window-substring](https://github.com/rohitdeka-1/Leetcode/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/rohitdeka-1/Leetcode/tree/master/0079-word-search) |
 | [0242-valid-anagram](https://github.com/rohitdeka-1/Leetcode/tree/master/0242-valid-anagram) |
+| [0257-binary-tree-paths](https://github.com/rohitdeka-1/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0387-first-unique-character-in-a-string](https://github.com/rohitdeka-1/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/rohitdeka-1/Leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/rohitdeka-1/Leetcode/tree/master/0567-permutation-in-string) |
@@ -203,6 +204,7 @@ Feel free to browse, learn, and contribute!
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/rohitdeka-1/Leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0079-word-search](https://github.com/rohitdeka-1/Leetcode/tree/master/0079-word-search) |
+| [0257-binary-tree-paths](https://github.com/rohitdeka-1/Leetcode/tree/master/0257-binary-tree-paths) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -219,6 +221,7 @@ Feel free to browse, learn, and contribute!
 | [0207-course-schedule](https://github.com/rohitdeka-1/Leetcode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/rohitdeka-1/Leetcode/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/rohitdeka-1/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/rohitdeka-1/Leetcode/tree/master/0547-number-of-provinces) |
 | [0572-subtree-of-another-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/0572-subtree-of-another-tree) |
@@ -277,6 +280,7 @@ Feel free to browse, learn, and contribute!
 | [0144-binary-tree-preorder-traversal](https://github.com/rohitdeka-1/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/rohitdeka-1/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/rohitdeka-1/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/0572-subtree-of-another-tree) |
 ## Binary Tree
@@ -292,6 +296,7 @@ Feel free to browse, learn, and contribute!
 | [0144-binary-tree-preorder-traversal](https://github.com/rohitdeka-1/Leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/rohitdeka-1/Leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/0226-invert-binary-tree) |
+| [0257-binary-tree-paths](https://github.com/rohitdeka-1/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/0572-subtree-of-another-tree) |
 ## DP on Trees
