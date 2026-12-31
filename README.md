@@ -227,6 +227,7 @@ Feel free to browse, learn, and contribute!
 | [0547-number-of-provinces](https://github.com/rohitdeka-1/Leetcode/tree/master/0547-number-of-provinces) |
 | [0572-subtree-of-another-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/0572-subtree-of-another-tree) |
 | [0841-keys-and-rooms](https://github.com/rohitdeka-1/Leetcode/tree/master/0841-keys-and-rooms) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/rohitdeka-1/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
 |  |
@@ -244,6 +245,7 @@ Feel free to browse, learn, and contribute!
 | [0226-invert-binary-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/0226-invert-binary-tree) |
 | [0547-number-of-provinces](https://github.com/rohitdeka-1/Leetcode/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/rohitdeka-1/Leetcode/tree/master/0841-keys-and-rooms) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/rohitdeka-1/Leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Union-Find
 |  |
@@ -286,6 +288,7 @@ Feel free to browse, learn, and contribute!
 | [0257-binary-tree-paths](https://github.com/rohitdeka-1/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/0572-subtree-of-another-tree) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -303,6 +306,7 @@ Feel free to browse, learn, and contribute!
 | [0257-binary-tree-paths](https://github.com/rohitdeka-1/Leetcode/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/0572-subtree-of-another-tree) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/rohitdeka-1/Leetcode/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## DP on Trees
 |  |
 | ------- |
